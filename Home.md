@@ -1,9 +1,9 @@
 # Web開発Wiki
-## Django
+## 1. Django
 Djangoに関するあれこれをメモしていきましょう
-## React
+## 2. React
 Reactに関するあれこれをメモしていきましょう
-## Django & React 連携
+## 3. Django & React 連携
 DjangoとReactの連携に関するあれこれをメモしていきましょう
-## Bootstrap
+## 4. Bootstrap
 Bootstrapに関するあれこれをメモしていきましょう
