@@ -1,1 +1,0 @@
-[1. Django](https://github.com/shu-ramen/webdev/wiki/1.-Django)
