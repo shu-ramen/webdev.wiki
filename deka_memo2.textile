@@ -21,5 +21,6 @@ polls.:しらん
 ```
 ・render
   HTMLを追記？するやつ
-
+・migrate
+　INSTALLED_APPS の設定を参照するとともに、 mysite/settings.py ファイルのデータベース設定に従って必要なすべてのデータベースのテーブルを作成します
  
