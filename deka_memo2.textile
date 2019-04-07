@@ -19,6 +19,11 @@ polls.:しらん
 ├──urls :urlリクエストに合うviews探す
 └── views :dataをDBから、htmlをテンプレートからとる
 ```
+
+```
+models
+あとで
+```
 ・render
   HTMLを追記？するやつ
 ・migrate
