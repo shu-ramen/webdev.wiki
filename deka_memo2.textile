@@ -1,12 +1,25 @@
-testDjango.    : 単なる入れ物
+```
+mysite.    : 単なる入れ物
 ├── manage.py  : Djangoプロジェクトを操作するためのコマンド
-└── testDjango : プロジェクトの本体. Import の時に使用する名前でもある
+└── mysite : プロジェクトの本体. Import の時に使用する名前でもある
     ├── __init__.py : このディレクトリがライブラリであることを宣言するファイル
-    ├── settings.py : このプロジェクトの設定ファイル
-    ├── urls.py     : URL宣言
+    ├── settings.py : このプロジェクトの設定ファイル.使うDBとか決める
     └── wsgi.py     : WSGI互換のあるサーバーでプロジェクトを動かすためのエントリーポイント
-
+```
 "分かりやすそうな図":https://camo.qiitausercontent.com/9884e4de15449f38f16292cce681eea0b02b0e8c/68747470733a2f2f71696974612d696d6167652d73746f72652e73332e616d617a6f6e6177732e636f6d2f302f3136353032332f61316562663561352d316536342d353662362d623833382d3837663662336364373336632e706e67
+```
+polls.:しらん
+├──__pycache__  :しらん
+└── migrations :ユーザーが設計したデータ構造を自動的にデータベースのスキーマに変更する
+├── __init__ :もうかいた
+├──admin :ログインするやつ？
+├──apps :しらん
+├──models :DBさわるやつ
+├──tests :しらん
+├──urls :urlリクエストに合うviews探す
+└── views :dataをDBから、htmlをテンプレートからとる
+```
+・render
+  HTMLを追記？するやつ
 
-・settings.py
  
